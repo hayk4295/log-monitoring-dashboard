@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+dashboard.html
+demo-filtered.html
